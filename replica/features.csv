@@ -1,0 +1,27 @@
+feature,area,priority,original,clone,notes
+List all Singapore stations,browse,must,yes,yes,from Radio Browser countrycode=SG plus a curated list
+Tap to play live stream,playback,must,yes,yes,MP3/AAC/HLS via Media3
+Mini-player persistent across screens,playback,must,yes,yes,
+Background playback,playback,must,yes,yes,MediaSessionService
+Lock-screen and Bluetooth controls,playback,must,yes,yes,Media3 notification + session
+Search by name or frequency,search,must,yes,yes,plus worldwide search fallback
+One-tap favourites,library,must,yes,yes,localStorage/IndexedDB
+Stream offline / error handling,playback,must,yes,yes,"retries the alternate URL once, then snackbar"
+No ads and no tracking,privacy,must,no,yes,no ad or analytics SDKs; only network calls are Radio Browser and the streams
+Recently played,library,should,yes,yes,last 30
+Sleep timer,playback,should,yes,yes,"runs in the service, 30 s fade-out"
+Light / dark / system theme,settings,should,yes,yes,
+Genre and network filters,browse,should,yes,partial,genre chips from directory tags; no network grouping
+Now-playing song title,playback,should,yes,yes,ICY metadata where the stream sends it
+Share station,sharing,should,yes,yes,Web Share API
+Installable app (PWA),platform,should,yes,skip,went native Android instead
+Wake-up alarm,alarm,could,yes,yes,"native AlarmManager.setAlarmClock, volume ramp, fallback tone, reboot-safe"
+Chromecast,playback,could,yes,no,not built
+International stations (BBC World Service etc.),browse,could,yes,partial,via worldwide search
+Reorder favourites,library,could,no,no,
+Add a custom stream URL,library,could,no,no,
+Ad banners and interstitials,ads,skip,yes,skip,deliberately removed
+Paid ad-free upgrade,payments,skip,yes,skip,not needed
+Location / device-ID sharing,privacy,skip,yes,skip,deliberately removed
+Podcasts and followed shows,content,skip,yes,skip,separate content catalogue
+Song identification,playback,skip,yes,skip,needs a licensed recognition service

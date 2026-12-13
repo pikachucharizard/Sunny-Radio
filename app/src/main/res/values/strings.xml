@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Sunny Radio</string>
+    <string name="alarm_channel">Radio prayer time alarm</string>
+    <string name="alarm_title">Prayer time</string>
+    <string name="alarm_starting">Tuning in to Warna 94.2…</string>
+    <string name="alarm_fallback">The station didn\'t answer, so a normal alarm tone is ringing instead.</string>
+    <string name="alarm_stop">Stop</string>
+</resources>
